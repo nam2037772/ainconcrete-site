@@ -66,6 +66,7 @@ var LEGACY_CASE_ROUTES = {
 };
 
 var LEGACY_GUIDE_ROUTES = {
+  "cfrp-sheet-manufacturers-history-017": "guide/cfrp-sheet-manufacturers-history-017.html",
   "jeju-chloride-spalling-repair-selection-016": "guide/jeju-chloride-spalling-repair-selection-016.html",
   "rebar-corrosion-spalling-repair-015": "guide/rebar-corrosion-spalling-repair-015.html",
   "repair-method-selection-014": "guide/repair-method-selection-014.html",
