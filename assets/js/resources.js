@@ -23,7 +23,7 @@ const RESOURCES = [
     category: '보수보강',
     date: '2026-12-09',
     summary: '국내 탄소섬유시트 보강은 일본 수입품 중심에서 1996년 국산화로 넘어왔습니다. 같은 해 시장에 들어온 한국카본(CARBONEX)과 SK케미칼(SKYFLEX)의 출발점과 제품 사양, 2021년 이후 바뀐 공급 구도, 그리고 자재 승인 때 확인할 항목을 정리했습니다.',
-    thumbnail: 'assets/images/guide/carbon-fiber-strengthening-012.webp',
+    thumbnail: 'assets/images/guide/cfrp-sheet-manufacturers-history-017.webp',
     file: '',
     tags: ['탄소섬유시트', 'CFRP', '한국카본', 'CARBONEX', 'SK케미칼', 'SKYFLEX', '도레이첨단소재', '구조보강 자재', '제주 콘크리트 보수보강'],
     content: `
@@ -90,6 +90,7 @@ const RESOURCES = [
       </ul>
       <p>시트와 수지는 한 세트로 시험·승인된 조합이므로, 시트만 바꾸고 수지를 기존대로 쓰는 식의 부분 교체는 하지 않습니다.</p>
       <p>※ 이 글의 연혁·점유율·매각 정보는 각 사의 공개자료와 언론보도를 정리한 것이며, 제품 사양은 제조사 카탈로그 기준입니다. 자재 승인과 설계에는 해당 제품의 최신 카탈로그와 시험성적서를 확인하시기 바랍니다.</p>
+      <p>대표 이미지: Duboyong, "Ready to use carbon fiber sheet in factory", <a href="https://commons.wikimedia.org/wiki/File:Ready_to_use_carbon_fiber_sheet.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. 크기와 비율을 조정해 사용했으며, 직조형 탄소섬유 소재 사진으로 특정 제조사 제품이 아닙니다.</p>
       <h3>7. 어떤 서비스로 이어지는가</h3>
       <p>현장에 맞는 보강재 선정과 시공은 <a href="../carbon-fiber-reinforcement.html">CFRP 탄소섬유 구조보강</a>과 <a href="../reinforcement.html">콘크리트 보수보강</a>에서 상담하실 수 있습니다. 보강 전에 철근부식과 박락 처리가 필요한 경우는 <a href="../guide/rebar-corrosion-spalling-repair-015.html">철근부식 및 콘크리트 박락 보수공법</a>을 함께 참고하세요.</p>
     `
