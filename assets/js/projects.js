@@ -72,6 +72,131 @@ const RETIRED_PROJECT_IDS = [
 
 const PROJECTS = [
   {
+    "id": "obsidian-case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear",
+    "source": "obsidian",
+    "case_no": "060",
+    "source_note": "data/case-sources/060.md",
+    "draft_file": "data/case-sources/060.md",
+    "review_required": false,
+    "title": "보 관통부 탄소섬유시트 보강 - 하부 휨보강과 U-wrap 전단보강",
+    "location": "",
+    "building": "",
+    "category": "탄소섬유",
+    "date": "2026-12",
+    "period": "",
+    "summary": "설비배관이 관통한 철근콘크리트 보를 바탕면 정리·에폭시 프라이머·퍼티로 바탕을 만든 뒤, 하부면 탄소섬유시트 휨보강과 옆면·하부면 U-wrap 전단보강 순서로 보강한 사례입니다.",
+    "problem": "",
+    "method": "",
+    "result": "",
+    "sections": [
+      {
+        "heading": "현장 개요",
+        "paragraphs": [
+          "• 설비배관이 철근콘크리트 보를 관통하면서 보 단면이 줄어든 현장입니다.",
+          "• 줄어든 단면의 휨·전단 내력을 보완하기 위해 탄소섬유시트(CFS) 부착공법으로 보강했습니다.",
+          "• 시공기간: 2026년 12월 12일 ~ 13일"
+        ]
+      },
+      {
+        "heading": "시공 순서",
+        "paragraphs": [
+          "1. 바탕면 정리 — 그라인딩으로 레이턴스·오염·돌출부를 제거하고, 시트가 꺾이는 보 하부 모서리를 둥글게 면취했습니다.",
+          "2. 에폭시 프라이머 — 콘크리트 표면에 침투시켜 표면을 강화하고 레진과의 부착력을 높였습니다.",
+          "3. 에폭시 퍼티 — 요철과 단차를 메워 시트 아래에 공극이 남지 않도록 평활하게 만들었습니다.",
+          "4. 보 하부면 시트 부착(휨보강) — 보 길이 방향으로 하부면에 탄소섬유시트를 에폭시 레진으로 함침·부착했습니다.",
+          "5. 보 옆면·하부면 U-wrap 감싸기(전단보강) — 보 축에 직각 방향으로 옆면과 하부를 U자로 감싸 에폭시 레진으로 부착했습니다."
+        ]
+      },
+      {
+        "heading": "왜 하부 휨보강과 U-wrap 전단보강인가",
+        "paragraphs": [
+          "• 관통부는 휨과 전단이 함께 약해집니다. 개구부가 있는 보를 시험한 연구들에서 보강하지 않으면 개구부 주변의 전단파괴가 먼저 일어났고, 개구부 주변을 감싸 구속해야 연성 거동이 확보되었습니다.",
+          "• 하부면 시트 = 휨보강. 정모멘트 구간에서는 보의 아래쪽이 인장측이므로, 길이 방향으로 붙인 시트가 인장철근을 외부에서 보태는 역할을 합니다. 가장 흔한 약점은 시트 끝부분이 콘크리트에서 떨어지는 박리(debonding)입니다.",
+          "• U-wrap = 전단보강 + 휨시트 정착. 옆면과 하부를 감싼 시트는 외부 늑근(스터럽) 역할을 합니다. ACI 440.2R은 감싸기 방식을 완전감싸기(4면)·U-wrap(3면)·측면부착(2면)으로 나누는데, 보 위에 슬래브가 일체로 붙어 있어 4면을 감쌀 수 없으므로 현장에서 쓸 수 있는 최선은 U-wrap입니다. 국내 실험에서도 U형 밴드를 둔 보강은 하부 시트의 계면박리를 지연시키고 연성 거동이 좋아졌습니다.",
+          "• 그래서 하부 시트를 먼저 붙이고 그 위를 U-wrap으로 덮는 순서로 시공했습니다."
+        ]
+      },
+      {
+        "heading": "바탕처리가 중요한 이유",
+        "paragraphs": [
+          "탄소섬유시트 보강은 접착으로 힘을 전달하는 공법이라 성능의 상당 부분이 바탕면 품질에서 정해집니다. 날카로운 모서리와 기포 구멍은 그라인딩으로 없애고, 완성면은 주름·공극·박리 없이 평탄해야 합니다. 레진은 섬유 사이에 충분히 함침시키고 롤러로 기포를 빼냅니다."
+        ]
+      },
+      {
+        "heading": "실효성과 한계",
+        "paragraphs": [
+          "• 개구부가 있는 보를 CFRP로 보강한 실험들에서 내력 향상은 확인됩니다. 다만 회복 정도는 구멍의 크기·모양·위치와 철근 절단 여부에 따라 달라지며, 스터럽이 절단된 경우에는 완전히 회복되지 않은 결과도 있습니다.",
+          "• 탄소섬유시트는 밖에서 덧대는 보강이므로 잘린 철근 자체를 되살리지는 못합니다. 관통 배관 주위는 시트를 잘라낼 수밖에 없어, 배관 양옆으로 시트 폭과 겹이음을 충분히 확보해야 합니다.",
+          "• 관통부가 기둥 가까운 지점부라면 보 위쪽이 인장측이 되어 하부 시트의 휨보강 효과는 제한적이고, U-wrap 전단보강의 비중이 커집니다.",
+          "• 보강량은 관통 위치·크기·철근 손상 여부를 확인한 구조검토로 정해야 합니다. 보 관통 사후 천공 현장이라면 현황 확인부터 상담해 주세요."
+        ]
+      },
+      {
+        "heading": "참고자료",
+        "paragraphs": [
+          "• ACI PRC-440.2-23 / ACI 440.2R-17, Guide for the Design and Construction of Externally Bonded FRP Systems for Strengthening Concrete Structures",
+          "• Experimental Investigation of RC Beam with Openings Strengthened Using FRP Sheets under Cyclic Load, Materials, 2020",
+          "• Strengthening RC beams with circular post-opening in shear zone by externally bonded CFRP, 2024",
+          "• 탄소섬유시트 휨보강보의 U형 밴드 효과, 한국구조물진단유지관리공학회 논문집",
+          "• ICRI, Best Practices for FRP surface preparation"
+        ]
+      }
+    ],
+    "representative_image": "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/representative.jpg",
+    "before_images": [
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/before-01.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/before-02.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/before-03.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/before-04.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/before-05.jpg"
+    ],
+    "process_images": [
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-01.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-02.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-03.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-04.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-05.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-06.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-07.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-08.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-09.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-10.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-11.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-12.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-13.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-14.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-15.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-16.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-17.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-18.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-19.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-20.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-21.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-22.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-23.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-24.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-25.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/process-26.jpg"
+    ],
+    "after_images": [
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/after-01.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/after-02.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/representative.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/after-04.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/after-05.jpg",
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/after-06.jpg"
+    ],
+    "thumbnail": "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/representative.jpg",
+    "after": "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/after-01.jpg",
+    "before": "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/before-01.jpg",
+    "images": [],
+    "featured": false,
+    "representative_images": [
+      "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/representative.jpg"
+    ],
+    "representative_alt": "보 관통부 탄소섬유시트 보강 완료 사진"
+  },
+  {
     "id": "obsidian-case-059-rooftop-elastic-urethane-waterproofing-process",
     "source": "obsidian",
     "case_no": "059",

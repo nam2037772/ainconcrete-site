@@ -11,6 +11,7 @@
    해당 목록 페이지로 보냅니다. shim 자체는 noindex 입니다.
    ============================================================ */
 var LEGACY_CASE_ROUTES = {
+  "obsidian-case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear": "case/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear.html",
   "obsidian-case-059-rooftop-elastic-urethane-waterproofing-process": "case/case-059-rooftop-elastic-urethane-waterproofing-process.html",
   "obsidian-case-058-bathroom-floor-leak-slab-hole-repair-waterproofing": "case/case-058-bathroom-floor-leak-slab-hole-repair-waterproofing.html",
   "obsidian-case-057-townhouse-flat-roof-liquid-rubber-waterproofing": "case/case-057-townhouse-flat-roof-liquid-rubber-waterproofing.html",
