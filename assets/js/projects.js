@@ -148,7 +148,8 @@ const PROJECTS = [
           "• Experimental Investigation of RC Beam with Openings Strengthened Using FRP Sheets under Cyclic Load, Materials, 2020",
           "• Strengthening RC beams with circular post-opening in shear zone by externally bonded CFRP, 2024",
           "• 탄소섬유시트 휨보강보의 U형 밴드 효과, 한국구조물진단유지관리공학회 논문집",
-          "• ICRI, Best Practices for FRP surface preparation"
+          "• ICRI, Best Practices for FRP surface preparation",
+          "• 「탄소섬유시트 보강공법 시공지침」 (당사 보유 시방서)"
         ]
       }
     ],
