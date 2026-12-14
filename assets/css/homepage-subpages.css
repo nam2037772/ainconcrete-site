@@ -233,3 +233,18 @@ body[data-page=about] .phero::after{background:linear-gradient(0deg,rgba(14,13,1
    원본 비율 그대로 전체를 보여 주고, PC 에서는 너무 커지지 않게 폭·높이를 제한합니다. */
 .detail__figure.detail__figure--contain{display:flex;justify-content:center}
 .detail__figure.detail__figure--contain img{width:auto;height:auto;max-width:min(100%,1040px);max-height:min(82vh,780px);object-fit:contain}
+
+/* 2026-12 데스크톱 서브페이지 히어로: 옅은 흰 안개(스크림)를 걷고 사진 위 어두운 그라데이션 + 흰 글씨로 바꿉니다.
+   흐릿한 회색 글씨가 '만든 느낌'을 줘서, 모바일과 같은 방향(사진 + 어두운 바탕 + 선명한 흰 글씨)으로 통일합니다. */
+@media (min-width:900px){
+.phero,
+body[data-page] .phero{background:#1b1a19}
+.phero::after,
+body[data-page] .phero::after{background:linear-gradient(90deg,rgba(14,13,12,.82) 0%,rgba(14,13,12,.66) 42%,rgba(14,13,12,.30) 75%,rgba(14,13,12,.18) 100%)}
+.phero__media img,
+body[data-page] .phero__media img{filter:grayscale(15%);opacity:1}
+.phero__inner{color:#fff}
+.phero .eyebrow{color:rgba(255,255,255,.78)}
+.phero h1{color:#fff}
+.phero__desc{font-size:1.125rem;line-height:1.8;color:rgba(255,255,255,.92)}
+}
