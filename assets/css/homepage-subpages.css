@@ -248,3 +248,8 @@ body[data-page] .phero__media img{filter:grayscale(15%);opacity:1}
 .phero h1{color:#fff}
 .phero__desc{font-size:1.125rem;line-height:1.8;color:rgba(255,255,255,.92)}
 }
+
+/* 2026-12 정리: 장식용 영문 소제목(TECHNICAL NOTES, CONTACT 등)을 숨기고,
+   위치 표시줄(HOME / …) 바로 다음 구간의 위쪽 여백을 줄입니다. */
+.eyebrow{display:none}
+nav.wrap + .section{padding-top:clamp(28px,3.5vw,44px)}
