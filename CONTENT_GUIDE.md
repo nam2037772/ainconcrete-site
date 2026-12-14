@@ -295,14 +295,15 @@ Vault/에릭_vault/사이트원본/01.1 노출콘기술/노출콘크리트 시�
 
 ```bash
 node tools/fetch-case-images.js --write             # 노트가 가리키는 사진만 가져오기
-node tools/rebuild-cases.js --write                  # 사이트 데이터 갱신 (vault 는 고치지 않음)
+node tools/rebuild-cases.js --only=NNN --write      # 새 사례 번호만 사이트 데이터에 반영
 node tools/build-site.js --write                     # 상세 페이지 · 목록 · sitemap 다시 만들기
 node tools/check-cases.js                            # 검증 (원본 노트와 한 장씩 대조)
 ```
 
 `--write` 없이 먼저 실행하면 **무엇이 바뀌는지 미리보기만** 보여줍니다.
-제목·요약·본문 등 발행대기 노트에 다듬어 둔 글은 그대로 쓰이며,
-사진 분류만 Raw 노트를 따릅니다.
+제목·요약·본문과 사진 분류는 옵시디언 `사이트원본/` 에서 정리한 원고를
+저장소 `data/case-sources/NNN.md` 로 옮긴 것을 씁니다. (발행대기 폴더는 쓰지 않습니다)
+자세한 순서는 README 의 "새 사례 등록 순서"를 봅니다.
 
 ---
 

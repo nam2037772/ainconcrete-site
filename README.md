@@ -43,12 +43,12 @@ ainsafe-site/
       └─ case-studies/case-<번호>-<slug>/  옵시디언 유래 시공기술사례 사진
 └─ tools/                  빌드 도구 없는 사이트를 위한 Node 스크립트 (배포물 아님)
    ├─ fetch-case-images.js Raw 노트가 가리키는 사진만 내려받아 사이트 경로로 저장
-   ├─ rebuild-cases.js     Raw + 발행대기 → projects.js 재작성 (사례 데이터 정본화)
+   ├─ rebuild-cases.js     사례 원본 → projects.js 재작성 (사례 데이터 정본화)
    ├─ check-cases.js       시공사례 데이터 검증 + Raw 대조 (배포 전 실행)
    └─ lib/
       ├─ raw-cases.js      에릭 검수본 Raw 노트 파서 (대표/시공전/시공중/시공후)
-      ├─ case-plan.js      Raw + 발행대기 → 사례별 이미지 배치 계획
-      └─ case-source.js    프론트매터 파서 · 발행대기 색인 · projects.js 읽기/쓰기
+      ├─ case-plan.js      사례 원본 → 사례별 이미지 배치 계획
+      └─ case-source.js    프론트매터 파서 · 사례 원본 색인 · projects.js 읽기/쓰기
 ```
 
 로컬 확인:
@@ -172,7 +172,7 @@ images: [assets/images/projects/101-1.jpg]
   assets/images/case-studies/case-NNN-<slug>/
     representative.jpg  before-01.jpg …  process-01.jpg …  after-01.jpg …
         ↓  node tools/rebuild-cases.js --write
-           (제목·요약·본문은 Wiki/홈페이지/발행대기/<slug>.md 또는 data/case-sources/NNN.md)
+           (제목·요약·본문은 data/case-sources/NNN.md)
   assets/js/projects.js
     representative_image / representative_images
     before_images / process_images / after_images
@@ -226,17 +226,28 @@ node tools/check-cases.js                          # 배포 전 검증 — 실�
 ```
 
 안전장치: `rebuild-cases --write` 는 지금 사이트에 있는 사례가 하나라도 빠지게 되면
-쓰지 않고 멈춥니다(종료코드 2). 원본 폴더나 발행대기 노트가 옮겨졌을 때 사례가 조용히
+쓰지 않고 멈춥니다(종료코드 2). 원본 폴더가 옮겨졌을 때 사례가 조용히
 내려가지 않게 하기 위해서입니다. 정말로 공개를 내릴 때만 `--allow-remove` 를 붙입니다.
 
-새 사례(048, 049 …) 등록 순서
-1. vault `사이트원본/01.1 노출콘기술/노출콘크리트 시공기술사례 - NNN.md` 에 사진 분류를 적습니다.
-2. 제목·요약·본문은 vault `Wiki/홈페이지/발행대기/<slug>.md` (프론트매터 `type: case`, `case_no: NNN`, `slug`)
-   또는 저장소 `data/case-sources/NNN.md` 에 둡니다. 둘 다 없으면 도구가 그 사례를 추가하지 않고 알려 줍니다.
-   같은 번호가 저장소에 있으면 저장소 원본이 우선합니다(사진 수가 vault 와 다르면 경고).
-   본문을 하자·공법·결과 세 칸이 아니라 원고의 소제목 그대로 쓰려면 프론트매터에 `layout: sections`
-   를 적습니다(`## 기술 메모` 절은 화면에 나오지 않습니다 — 047 참고).
-3. 위 도구를 미리보기 → `--write` 순서로 실행하고 `check-cases` · `check-site` 로 검증합니다.
+새 사례 등록 순서 (현재 작업 방식 — 발행대기 폴더는 쓰지 않습니다)
+1. 옵시디언 vault `사이트원본/<분야 폴더>/` 에 원고를 쓰고 정리합니다.
+   (예: `01.1 노출콘기술`, `01.2 인젝션 특수방수`, `01.3 콘크리트 보수보강`)
+   사진은 `![[첨부 파일명]]` 으로 넣고 파일은 vault `Assets/` 에 둡니다.
+2. 정리된 원고를 저장소 `data/case-sources/NNN.md` 로 옮깁니다(다음 사례번호 NNN).
+   프론트매터: `type: case`, `case_no`, `title`, `description`, `category`, `slug`,
+   `layout: sections`, `vault_source`(원본 노트 경로), `source_id`(원본 번호). 날짜를 표시하지 않으려면 `date:` 를 비웁니다.
+   본문 뒤에 `# 이미지분류` → `## 대표사진 / ## 시공전 / ## 시공중 / ## 시공후` 를 적습니다.
+   (참고: `data/case-sources/058.md`, `060.md`)
+3. 그 번호만 골라서 반영합니다. 전체 재작성은 vault 에 원본이 없는 기존 사례를 빼려 하므로 쓰지 않습니다.
+   ```bash
+   node tools/fetch-case-images.js --write
+   git checkout data/case-image-sources.json   # 기존 사례 기록이 지워지지 않게 되돌린 뒤 NNN 항목만 남김
+   node tools/rebuild-cases.js --only=NNN --write
+   node tools/build-site.js --write
+   node tools/check-site.js
+   ```
+   `fetch-case-images` 는 `data/case-image-sources.json` 을 지금 찾을 수 있는 사례만으로 다시 씁니다.
+   커밋 전에 diff 를 보고 NNN 항목만 추가되도록 정리합니다.
 
 `check-cases.js` 가 확인하는 것: 스크립트 문법, 모든 사례의 대표 이미지 존재,
 참조 이미지 파일 실재, 원격 링크가 남아 있지 않은지, id 중복·별칭, 통합 목록 항목 수,
