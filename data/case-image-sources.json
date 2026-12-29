@@ -2163,49 +2163,5 @@
   "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/representative.jpg": {
     "source": "vault:Assets/20261213_135332.jpg",
     "sha256": "4aa70332c9e41a88d857810a3a1572ce2bfd914f7633e21bde60882ac4be3f32"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/after-01.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_10.jpg",
-    "sha256": "99dca02ee9a1fe54bbcd1d494c49a1c49838a386bcae6a9468dfa77ae3386973"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/before-01.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_01.jpg",
-    "sha256": "851dbbd7eb4e88cf187715415b3585dec20ba5db08bff1e2130dc7644a8053cf"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-01.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_02.jpg",
-    "sha256": "c00126d90ecfd5b092e8da86da30309e663791c7818f11c7970818c626928540"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-02.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_03.jpg",
-    "sha256": "a58a83e364c7c4069594ef35c9ef2f9673895585b2e26ff3f606d56994a73935"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-03.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_04.jpg",
-    "sha256": "cec864347519dfc44e245c1a662bae2787803a0058daa5407201e2973f2749a6"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-04.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_05.jpg",
-    "sha256": "b336127cf836b0f004e6e465510627d2c9b9d34f3e15bdea6fc067ed8ebc8966"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-05.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_06.jpg",
-    "sha256": "c55207e0ac3f655db4b126526444b27dfd45bd7aa8d915098ee40f96f341f69e"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-06.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_07.jpg",
-    "sha256": "391c46f4e9736e358c11619a7a1611bf14e0d141615027cb7ef4671beb1ac2c3"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-07.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_08.jpg",
-    "sha256": "8eae7ebcbf9fb9f09e8d5c75e34f12f5d6e871da17984c0c5100dff8555ee1cf"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-08.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_09.jpg",
-    "sha256": "f2c916160b9a99454fa9d8e9e3e9485a5333c7d034b2cd09e1a01d585ecf827e"
-  },
-  "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/representative.jpg": {
-    "source": "vault:Assets/성산포수협_H빔보강_11.jpg",
-    "sha256": "2e77e81dd0cbddc3aea0746df5003427f9ac4a18e496f295aa0865ac6b1f51f8"
   }
 }
