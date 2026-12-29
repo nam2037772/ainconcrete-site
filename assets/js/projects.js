@@ -72,6 +72,104 @@ const RETIRED_PROJECT_IDS = [
 
 const PROJECTS = [
   {
+    "id": "obsidian-case-061-stairwell-landing-h-beam-reinforcement-three-point-support",
+    "source": "obsidian",
+    "case_no": "061",
+    "source_note": "data/case-sources/061.md",
+    "draft_file": "data/case-sources/061.md",
+    "review_required": false,
+    "title": "제주 계단실 H빔 보강 - 캔틸레버 계단참 3점지지 강재보강",
+    "location": "",
+    "building": "",
+    "category": "강재보강",
+    "date": "",
+    "period": "",
+    "summary": "제주 서귀포 성산포수협 리모델링 계단참 H빔 보강 사례. 방청 도장, 동바리 지지, 볼트 접합·앵커 고정, 우레탄 마감으로 캔틸레버를 3점지지했습니다.",
+    "problem": "• 캔틸레버 계단참은 고정단에 하중이 모입니다. 휨모멘트는 고정단에서, 처짐은 자유단에서 가장 큽니다. 보행으로 반복하중과 진동을 받는 부위입니다. • 받침점을 늘려 3점지지로 바꿨습니다. 계단실 양쪽 벽체에 H빔을 걸어 2점을 만들고, 자유단 쪽에서 1점을 더 받쳐 하중을 나눠 보냅니다. • 지지 간격이 짧아지면 처짐과 보행 진동을 줄이는 데 유리합니다.",
+    "method": "1. 자재 준비·방청 도장 — H빔 부재와 부속철물을 현장 외부 작업장에서 방청 도장했습니다. 2. H빔 설치 — 동바리로 계단참을 받친 상태에서 H빔을 볼트 접합하고 앵커로 고정했습니다. 3. 마감 도장 — 설치한 H빔을 벽체·천장 색상에 맞춰 우레탄으로 마감했습니다.",
+    "result": "",
+    "sections": [
+      {
+        "heading": "시공 개요",
+        "paragraphs": [
+          "• 현장: 성산포수협 리모델링공사",
+          "• 보강 부위: 계단실 상부 (계단참 하부)",
+          "• 보강 목적: 계단참 구조 보강",
+          "• 보강 공법: H빔 설치 보강공법 (볼트 접합·앵커 고정)",
+          "• 주요 자재: H빔, 접합 플레이트, 앵커볼트, 방청 하도, 우레탄 마감 도장재",
+          "• 시공 기간: 2026.12.21 ~ 2026.12.28"
+        ]
+      },
+      {
+        "heading": "시공 방법 / 공정",
+        "paragraphs": [
+          "1. 자재 준비·방청 도장 — H빔 부재와 부속철물을 현장 외부 작업장에서 방청 도장했습니다.",
+          "2. H빔 설치 — 동바리로 계단참을 받친 상태에서 H빔을 볼트 접합하고 앵커로 고정했습니다.",
+          "3. 마감 도장 — 설치한 H빔을 벽체·천장 색상에 맞춰 우레탄으로 마감했습니다."
+        ]
+      },
+      {
+        "heading": "문제 / 기술적 판단",
+        "paragraphs": [
+          "• 캔틸레버 계단참은 고정단에 하중이 모입니다. 휨모멘트는 고정단에서, 처짐은 자유단에서 가장 큽니다. 보행으로 반복하중과 진동을 받는 부위입니다.",
+          "• 받침점을 늘려 3점지지로 바꿨습니다. 계단실 양쪽 벽체에 H빔을 걸어 2점을 만들고, 자유단 쪽에서 1점을 더 받쳐 하중을 나눠 보냅니다.",
+          "• 지지 간격이 짧아지면 처짐과 보행 진동을 줄이는 데 유리합니다."
+        ]
+      },
+      {
+        "heading": "시공 포인트",
+        "paragraphs": [
+          "• 설치 중에는 동바리로 계단참을 먼저 받쳐, 보강재가 하중을 나눠 받을 수 있게 합니다.",
+          "• 벽체 앵커는 기존 콘크리트의 강도와 연단거리를 확인하고 시공합니다.",
+          "• 좁은 계단실에서는 볼트 접합이 화기 작업을 줄이고 시공오차를 현장에서 맞추기 쉽습니다.",
+          "• 제주 해풍 환경을 고려해 반입 전에 방청 도장을 하고, 설치 후 우레탄으로 마감합니다."
+        ]
+      },
+      {
+        "heading": "확인할 점",
+        "paragraphs": [
+          "• 받침점이 추가되면 기존 계단참의 힘 흐름이 달라지므로, 부재 크기와 정착 방법은 현장별 구조검토로 정해야 합니다."
+        ]
+      },
+      {
+        "heading": "자주 묻는 질문",
+        "paragraphs": [
+          "• 캔틸레버 계단참은 어떻게 보강하나요? 이 현장은 계단실 양쪽 벽체에 H빔을 걸고 자유단 쪽을 한 번 더 받쳐 3점지지로 보강했습니다. 방법과 부재 크기는 현장별 구조검토로 정합니다.",
+          "• H빔 보강 공사는 어떤 순서로 하나요? 방청 도장, 동바리 지지, H빔 볼트 접합과 앵커 고정, 마감 도장 순서로 진행했습니다.",
+          "• H빔을 설치할 때 동바리는 왜 받치나요? 계단참을 먼저 받쳐 하중을 잠시 덜어낸 상태에서 끼워야 보강재가 하중을 나눠 받을 수 있기 때문입니다.",
+          "• 해안 지역에서 강재보강을 해도 녹슬지 않나요? 방청 하도와 마감 도장으로 부식을 늦추지만 영구적이지는 않으므로, 도막 상태를 주기적으로 확인해야 합니다."
+        ]
+      }
+    ],
+    "representative_image": "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/representative.jpg",
+    "before_images": [
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/before-01.jpg"
+    ],
+    "process_images": [
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-01.jpg",
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-02.jpg",
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-03.jpg",
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-04.jpg",
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-05.jpg",
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-06.jpg",
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-07.jpg",
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/process-08.jpg"
+    ],
+    "after_images": [
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/after-01.jpg",
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/representative.jpg"
+    ],
+    "thumbnail": "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/representative.jpg",
+    "after": "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/after-01.jpg",
+    "before": "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/before-01.jpg",
+    "images": [],
+    "featured": false,
+    "representative_images": [
+      "assets/images/case-studies/case-061-stairwell-landing-h-beam-reinforcement-three-point-support/representative.jpg"
+    ],
+    "representative_alt": "제주 성산포수협 계단실 계단참 하부 H빔 강재보강 시공 완료 사진"
+  },
+  {
     "id": "obsidian-case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear",
     "source": "obsidian",
     "case_no": "060",

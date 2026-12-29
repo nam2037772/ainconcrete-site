@@ -71,6 +71,7 @@ const SERVICE_BY_CATEGORY = {
   '탄소섬유':     { name: '제주 탄소섬유 보강 · CFRP 구조보강', page: 'carbon-fiber-reinforcement.html' },
   '철판보강':     { name: '제주 철판보강 · 강판보강 에폭시 인젝션', page: 'steel-plate-reinforcement.html' },
   '강판보강':     { name: '제주 철판보강 · 강판보강 에폭시 인젝션', page: 'steel-plate-reinforcement.html' },
+  '강재보강':     { name: '제주 철판보강 · 강재보강', page: 'steel-plate-reinforcement.html' },
   '표면강화':     { name: '제주 콘크리트 표면강화 · 발수코팅', page: 'concrete-surface-protection.html' },
   '인젝션':       { name: '누수보수·특수방수', page: 'waterproof.html' },
   /* 누수보수·특수방수 사례가 모두 인젝션 공법은 아니므로 '인젝션' 이라는 이름을 붙이지 않습니다 (JSON-LD about · 버튼 문구에 쓰임) */
