@@ -45,6 +45,8 @@
        main.js · content.js · tools/lib/site-data.js 세 곳의 구현이
        항상 같아야 합니다. */
   function byRecencyDesc(a, b) {
+    /* 시공사례끼리는 사례번호가 곧 등록 순서입니다. 시공일은 일부에만 있어 쓰지 않습니다. */
+    if (a.case_no && b.case_no && a.case_no !== b.case_no) return String(b.case_no).localeCompare(String(a.case_no));
     var da = normDate(a.date), db = normDate(b.date);
     if (da !== db) {
       if (!da) return 1;

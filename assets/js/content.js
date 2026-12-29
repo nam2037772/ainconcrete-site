@@ -245,19 +245,16 @@ var CONTENT = (function () {
   if (typeof RESOURCES !== 'undefined') list = list.concat(RESOURCES.map(resourceToContent));
   if (typeof PROJECTS !== 'undefined') list = list.concat(PROJECTS.map(projectToContent));
   list.forEach(function (item) { item.searchText = contentSearchText(item); });
-  return list.sort(function (a, b) {
-    var ka = a.sortKey || '';
-    var kb = b.sortKey || '';
-    if (ka !== kb) {
-      if (!ka) return 1;
-      if (!kb) return -1;
-      return kb.localeCompare(ka);
-    }
-    var na = String(a.caseNo || '');
-    var nb = String(b.caseNo || '');
-    if (na !== nb) return nb.localeCompare(na);
-    return String(a.title || '').localeCompare(String(b.title || ''), 'ko');
+  /* 시공사례는 사례번호(등록 순서) 내림차순, 기술자료는 날짜 최신순.
+     목록 페이지는 유형별로만 보여 주므로 두 묶음을 따로 정렬해 잇습니다. */
+  function byTitle(a, b) { return String(a.title || '').localeCompare(String(b.title || ''), 'ko'); }
+  var cases = list.filter(function (i) { return i.type === 'case'; }).sort(function (a, b) {
+    return String(b.caseNo || '').localeCompare(String(a.caseNo || '')) || byTitle(a, b);
   });
+  var docs = list.filter(function (i) { return i.type !== 'case'; }).sort(function (a, b) {
+    return String(b.sortKey || '').localeCompare(String(a.sortKey || '')) || byTitle(a, b);
+  });
+  return cases.concat(docs);
 })();
 
 /* 실제로 항목이 존재하는 통합 필터만 반환 (빈 필터를 화면에 두지 않기 위함).
