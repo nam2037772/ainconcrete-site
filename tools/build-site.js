@@ -434,6 +434,21 @@ function poolFor(baseType) {
    — main.js 의 STEP 과 같은 값입니다. */
 const STEP = 12;
 
+/* 시공사례 목록을 검색·답변엔진이 읽을 수 있게 ItemList 로도 내보냅니다. 카드와 같은 순서입니다. */
+function injectCaseList(text) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    '@id': absUrl(SITE_URL, 'projects.html') + '#cases',
+    itemListElement: poolFor('case').map((item, i) => (
+      { '@type': 'ListItem', position: i + 1, name: item.title, url: absUrl(SITE_URL, item.url) }))
+  };
+  const block = `<script type="application/ld+json" id="caseList">\n${jsonld(data)}\n</script>\n`;
+  const eol = text.indexOf('\r\n') > -1 ? '\r\n' : '\n';
+  const clean = text.replace(/<script type="application\/ld\+json" id="caseList">[\s\S]*?<\/script>\r?\n/, '');
+  return clean.replace('</head>', () => block.replace(/\n/g, eol) + '</head>');
+}
+
 function injectGrid(file, baseType, text) {
   const start = text.indexOf(GRID_MARK.open);
   const end = text.indexOf(GRID_MARK.close);
@@ -1395,6 +1410,7 @@ function main() {
     injectGrid('projects.html', 'case', readPage('projects.html')),
     injectGrid('resources.html', 'technical', readPage('resources.html'))
   ];
+  grids[0].next = injectCaseList(grids[0].next);
   grids.forEach((g) => pageText.set(g.file, g.next));
 
   /* 3단계 — 서비스 · 자재 페이지의 관련 콘텐츠 위젯을 정적으로 채웁니다.
