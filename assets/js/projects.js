@@ -175,7 +175,8 @@ const PROJECTS = [
     "representative_images": [
       "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg"
     ],
-    "representative_alt": "제주 노형동 창호 상부 콘크리트 박락 단면복구 및 수성페인트 도장 마감 완료 사진"
+    "representative_alt": "제주 노형동 창호 상부 콘크리트 박락 단면복구 및 수성페인트 도장 마감 완료 사진",
+    "blog_url": "https://blog.naver.com/ainsafe/224539148057"
   },
   {
     "id": "obsidian-case-061-stairwell-landing-h-beam-reinforcement-three-point-support",
