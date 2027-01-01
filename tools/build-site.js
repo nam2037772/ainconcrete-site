@@ -189,6 +189,7 @@ function buildCasePage(p, sorted, idx) {
   /* 날짜는 자료에 있을 때만 넣습니다 — 없는 날짜를 만들지 않습니다. */
   if (p.date) article.datePublished = p.date;
   if (p.location) article.contentLocation = { '@type': 'Place', name: p.location };
+  if (p.blog_url) article.sameAs = p.blog_url;
 
   const schema = jsonld({
     '@context': 'https://schema.org',
@@ -243,7 +244,8 @@ ${R.caseBody(p, ci, SUB_PREFIX, FALLBACK_IMAGE)}
     <div class="section__more">
       <a class="btn btn--dark" href="${SUB_PREFIX}projects.html">전체 시공사례 보기</a>
       <a class="btn btn--line" href="${SUB_PREFIX}${svc.page}">${esc(svc.name)} 공정 보기</a>${guide ? `
-      <a class="btn btn--line" href="${SUB_PREFIX}${guidePath(guide.id)}">관련 기술자료 보기</a>` : ''}
+      <a class="btn btn--line" href="${SUB_PREFIX}${guidePath(guide.id)}">관련 기술자료 보기</a>` : ''}${p.blog_url ? `
+      <a class="btn btn--line" href="${esc(p.blog_url)}" target="_blank" rel="noopener noreferrer">아인산업안전 공식블로그 보기</a>` : ''}
     </div>
   </div>
 </section>

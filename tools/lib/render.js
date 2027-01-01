@@ -329,6 +329,7 @@ function caseBody(p, ci, prefix, FALLBACK_IMAGE) {
           '<div><dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd></div>'
         ).join('') + '</dl>' +
         '<a class="btn btn--dark btn--block" href="' + prefix + 'contact.html">같은 유형으로 상담하기</a>' +
+        (p.blog_url ? '<a class="btn btn--line btn--block" href="' + esc(p.blog_url) + '" target="_blank" rel="noopener noreferrer" style="margin-top:10px">공식 블로그 시공 상세 보기</a>' : '') +
       '</aside>' +
     '</div>' +
     phasesHtml;

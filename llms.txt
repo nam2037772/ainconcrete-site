@@ -57,8 +57,9 @@
 
 ## 시공사례
 
-시공 전·중·후 사진과 적용 공법, 콘채 배합을 보정 없이 기록한 52건의 사례가 있습니다(노출콘크리트 42건 · 보수보강 2건 · 누수보수·특수방수 8건). 전체 목록: [시공사례](https://ainconcrete.com/projects.html)
+시공 전·중·후 사진과 적용 공법, 콘채 배합을 보정 없이 기록한 53건의 사례가 있습니다(노출콘크리트 42건 · 보수보강 3건 · 누수보수·특수방수 8건). 전체 목록: [시공사례](https://ainconcrete.com/projects.html)
 
+- [제주 노형동 콘크리트 박락 긴급보수 - 철근 녹전환·고강도 보수몰탈 단면복구](https://ainconcrete.com/case/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair.html): 제주시 노형동 창호 상부 콘크리트 박락 및 철근 노출 부위를 브러시 녹 제거·타스 블랙타스 녹전환제·프라이머·마페이 CD1 고강도 보수몰탈·아크릴 릭필러 면보정·수성페인트 도장 순서로 단면복구한 사례.
 - [계단실 H빔 보강 - 캔틸레버 계단참 3점지지 강재보강](https://ainconcrete.com/case/case-061-stairwell-landing-h-beam-reinforcement-three-point-support.html): 리모델링 현장의 계단참 하부를 H빔으로 보강한 사례. 방청 도장, 동바리 지지, 볼트 접합·앵커 고정, 도장 마감 순서.
 - [보 관통부 탄소섬유시트 보강 - 하부 휨보강과 U-wrap 전단보강 (CFRP)](https://ainconcrete.com/case/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear.html): 설비배관 관통으로 단면이 줄어든 RC 보를 탄소섬유시트로 보강한 사례.
 - [옥상 탄성우레탄 방수 시공과정 - 바탕정리·하도·씰란트·중도](https://ainconcrete.com/case/case-059-rooftop-elastic-urethane-waterproofing-process.html): 옥상 바닥의 구배를 확인하고 바탕을 정리한 뒤 우레탄 하도, 씰란트, 탄성우레탄 중도 순서로 시공한 옥상 방수 사례입니다. 상도는 공정 설명으로 함께 정리했습니다.

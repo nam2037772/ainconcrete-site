@@ -2163,5 +2163,29 @@
   "assets/images/case-studies/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear/representative.jpg": {
     "source": "vault:Assets/20261213_135332.jpg",
     "sha256": "4aa70332c9e41a88d857810a3a1572ce2bfd914f7633e21bde60882ac4be3f32"
+  },
+  "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/after-01.jpg": {
+    "source": "vault:Assets/노형동_콘크리트보수_05.jpg",
+    "sha256": "b059c30b61930234f4884057f0444c14d21b5ca98912731089ff2c1e9b446d1e"
+  },
+  "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/before-01.jpg": {
+    "source": "vault:Assets/노형동_콘크리트보수_01.jpg",
+    "sha256": "58b87ebed44e09b839fcbf77f83b93112d1afa8c9864fbcb65024020e60912f5"
+  },
+  "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/process-01.jpg": {
+    "source": "vault:Assets/노형동_콘크리트보수_02.jpg",
+    "sha256": "991b02a62a2802b18b3269dd154ad2e2046ef05b337cb2f36f759856ccd88911"
+  },
+  "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/process-02.jpg": {
+    "source": "vault:Assets/노형동_콘크리트보수_03.jpg",
+    "sha256": "b2108e0b4a4d3e4176bce01bebab0dbcc5b0788ef22e3579ac17bccfc3515472"
+  },
+  "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/process-03.jpg": {
+    "source": "vault:Assets/노형동_콘크리트보수_04.jpg",
+    "sha256": "22b389393b1501e05a0ee3e44f58eb012eeb2e8208ee9e3d436a0594f247325e"
+  },
+  "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg": {
+    "source": "vault:Assets/노형동_콘크리트보수_06.jpg",
+    "sha256": "31269db0d8a637f99a3b66daf22d67fdbc80f20cbc3b8fc9dcaaf9cab68caa6d"
   }
 }

@@ -127,7 +127,7 @@ function toProject(plan, previous) {
     review_required: String(fm.review_required) === 'true',
 
     title: fm.title || '',
-    location: prev.location || '',
+    location: prev.location || fm.location || '',
     building: prev.building || '',
     category: fm.category || '',
     date: prev.date || fm.date || '',
@@ -159,6 +159,8 @@ function toProject(plan, previous) {
   /* 대표사진 대체 텍스트 — 원고에 적었을 때만 (예: 시공 전·후 비교 이미지).
      없으면 화면은 기존 문구("… 시공 완료 사진" 등)를 씁니다. */
   if (fm.representative_alt) project.representative_alt = fm.representative_alt;
+  /* 공식 블로그 상호 링크 — 원고에 적었을 때만 상세페이지·구조화 데이터에 연결합니다. */
+  if (fm.blog_url) project.blog_url = fm.blog_url;
   /* representative_fit: contain — 상세페이지 대표사진을 자르지 않고 전체를 보여 줍니다
      (예: 라벨이 있는 시공 전·후 비교 이미지). 고화질본이 있으면 함께 적습니다. */
   if (String(fm.representative_fit || '') === 'contain') {
