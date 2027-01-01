@@ -67,24 +67,25 @@ const RETIRED_PROJECT_IDS = [
   "obsidian-case-018-exposed-concrete-crack-repair-conche-middlegray-ivory",
   "obsidian-case-016-exposed-concrete-color-tone-demo-iron-oxide-white-cement",
   "obsidian-case-003-euroform-exposed-concrete-airless-spray-500sqm",
-  "obsidian-case-046-jeju-hyeopjae-uhpc-panel-crack-repair"
+  "obsidian-case-046-jeju-hyeopjae-uhpc-panel-crack-repair",
+  "obsidian-case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair"
 ];
 
 const PROJECTS = [
   {
-    "id": "obsidian-case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair",
+    "id": "obsidian-case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair",
     "source": "obsidian",
     "case_no": "062",
     "source_note": "data/case-sources/062.md",
     "draft_file": "data/case-sources/062.md",
     "review_required": false,
-    "title": "제주 노형동 콘크리트 박락 긴급보수 - 철근 녹전환·고강도 보수몰탈 단면복구",
-    "location": "제주시 노형동",
+    "title": "제주도 콘크리트 박락 긴급보수 - 철근 녹전환·고강도 보수몰탈 단면복구",
+    "location": "",
     "building": "",
     "category": "단면복구",
     "date": "2026-12-31",
     "period": "",
-    "summary": "제주시 노형동 창호 상부 콘크리트 박락·철근 노출 긴급보수 사례. 철근 녹 제거와 녹전환제 도포 후 마페이 CD1 고강도 보수몰탈 단면복구·면보정·수성페인트로 마감했습니다.",
+    "summary": "제주도 창호 상부 콘크리트 박락·철근 노출 긴급보수 사례. 철근 녹 제거와 녹전환제 도포 후 마페이 CD1 고강도 보수몰탈 단면복구·면보정·수성페인트로 마감했습니다.",
     "problem": "• 철근 부식 팽창이 콘크리트 박락을 일으킵니다. 창호 상부처럼 수분과 습기가 모이기 쉬운 부위는 콘크리트 탄산화나 염화물 침투, 피복 부족이 겹치면 내부 철근의 부동태 피막이 깨지면서 부식이 시작됩니다. • 떨어진 콘크리트만 몰탈로 메우면 재박락합니다. 철근이 녹슬면 부피가 팽창해 주변 콘크리트를 안쪽에서 밀어냅니다. 들뜬 녹을 그대로 덮으면 부식이 계속 진행돼 보수 부위가 다시 들뜨거나 떨어져 나갑니다. • 녹 제거 → 방청·녹전환 → 단면복구 → 면보정·마감 순서로 철근 주변의 부식 요인을 먼저 처리하고, 알칼리성 고강도 시멘트계 보수몰탈로 철근 보호 환경을 되살리는 것이 핵심입니다.",
     "method": "1. 철근 녹 처리 — 노출된 철근 표면의 들뜬 녹과 스케일을 브러시로 물리적으로 제거한 뒤, 타스 블랙타스 녹전환제를 도포해 잔존 산화물을 안정화했습니다. 2. 프라이머 도포 — 박락 부위와 기존 콘크리트 접착면에 프라이머를 도포해 보수몰탈과의 부착력을 확보했습니다. 3. 고강도 보수몰탈 단면 보수 — 마페이 CD1(MAPEI Planitop CD1) 고강도 보수몰탈로 탈락된 콘크리트 단면을 밀실하게 복구했습니다. 4. 면보정 — 단면 복구면과 주변 기존 면의 경계 단차를 줄이기 위해 아크릴 릭필러로 표면을 고르게 보정했습니다. 5. 도장 마감 — 면보정 건조 후 주변 색상과 어우러지도록 수성페인트 도장으로 최종 마감했습니다.",
     "result": "",
@@ -92,7 +93,7 @@ const PROJECTS = [
       {
         "heading": "시공 개요",
         "paragraphs": [
-          "• 공사명: 제주도 콘크리트 박락 긴급보수 (제주시 노형동)",
+          "• 공사명: 제주도 콘크리트 박락 긴급보수",
           "• 보수 부위: 창호 상부 주변 콘크리트 박락 및 철근 노출부",
           "• 보수 목적: 노출 철근의 녹 처리와 박락 단면 복구",
           "• 보수 공법: 고강도 보수몰탈 단면복구",
@@ -141,7 +142,7 @@ const PROJECTS = [
         "paragraphs": [
           "• 콘크리트 박락으로 철근이 드러났을 때 보수몰탈로 바로 덮으면 안 되나요? 안 됩니다. 철근의 녹을 제거하고 방청·녹전환 처리 없이 몰탈만 덧바르면 내부 부식 팽창이 계속 진행되어 같은 자리나 인접 부위가 다시 들뜨고 박락됩니다.",
           "• 녹전환제(블랙타스)를 바르면 브러시로 녹을 벗기지 않아도 되나요? 아닙니다. 녹전환제는 물리적 녹 제거를 대신하지 않습니다. 느슨한 녹과 스케일을 브러시로 먼저 제거한 뒤 잔존 산화물 안정화와 재부식 억제를 위해 녹전환제를 도포합니다.",
-          "• 창호 상부 콘크리트 박락 단면복구에는 어떤 자재를 사용했나요? 이번 제주 노형동 현장에서는 타스 블랙타스 녹전환제, 프라이머, 마페이 CD1 고강도 보수몰탈(KS F 4042 계열 단면복구재), 아크릴 릭필러, 수성페인트를 공정 순서에 맞춰 적용했습니다.",
+          "• 창호 상부 콘크리트 박락 단면복구에는 어떤 자재를 사용했나요? 이번 제주 현장에서는 타스 블랙타스 녹전환제, 프라이머, 마페이 CD1 고강도 보수몰탈(KS F 4042 계열 단면복구재), 아크릴 릭필러, 수성페인트를 공정 순서에 맞춰 적용했습니다.",
           "• 박락 부위 보수만으로 충분한지, 구조보강이 필요한지 어떻게 구분하나요? 표층 피복 탈락과 경미한 철근 녹은 단면복구로 대응할 수 있지만, 철근 단면 손실이 크거나 구조균열·처짐·반복 박락이 동반된 경우에는 구조검토 후 탄소섬유시트(CFRP)나 강재보강 등 구조보강 여부를 판단해야 합니다."
         ]
       },
@@ -154,28 +155,28 @@ const PROJECTS = [
         ]
       }
     ],
-    "representative_image": "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg",
+    "representative_image": "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg",
     "before_images": [
-      "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/before-01.jpg"
+      "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/before-01.jpg"
     ],
     "process_images": [
-      "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/process-01.jpg",
-      "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/process-02.jpg",
-      "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/process-03.jpg"
+      "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/process-01.jpg",
+      "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/process-02.jpg",
+      "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/process-03.jpg"
     ],
     "after_images": [
-      "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/after-01.jpg",
-      "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg"
+      "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/after-01.jpg",
+      "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg"
     ],
-    "thumbnail": "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg",
-    "after": "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/after-01.jpg",
-    "before": "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/before-01.jpg",
+    "thumbnail": "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg",
+    "after": "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/after-01.jpg",
+    "before": "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/before-01.jpg",
     "images": [],
     "featured": false,
     "representative_images": [
-      "assets/images/case-studies/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg"
+      "assets/images/case-studies/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair/representative.jpg"
     ],
-    "representative_alt": "제주 노형동 창호 상부 콘크리트 박락 단면복구 및 수성페인트 도장 마감 완료 사진",
+    "representative_alt": "제주도 창호 상부 콘크리트 박락 단면복구 및 수성페인트 도장 마감 완료 사진",
     "blog_url": "https://blog.naver.com/ainsafe/224539148057"
   },
   {

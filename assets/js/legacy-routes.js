@@ -11,7 +11,7 @@
    해당 목록 페이지로 보냅니다. shim 자체는 noindex 입니다.
    ============================================================ */
 var LEGACY_CASE_ROUTES = {
-  "obsidian-case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair": "case/case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair.html",
+  "obsidian-case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair": "case/case-062-jeju-concrete-spalling-rebar-corrosion-mortar-repair.html",
   "obsidian-case-061-stairwell-landing-h-beam-reinforcement-three-point-support": "case/case-061-stairwell-landing-h-beam-reinforcement-three-point-support.html",
   "obsidian-case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear": "case/case-060-beam-penetration-carbon-fiber-sheet-flexural-u-wrap-shear.html",
   "obsidian-case-059-rooftop-elastic-urethane-waterproofing-process": "case/case-059-rooftop-elastic-urethane-waterproofing-process.html",
@@ -138,5 +138,6 @@ var RETIRED_CASE_IDS = [
   "obsidian-case-018-exposed-concrete-crack-repair-conche-middlegray-ivory",
   "obsidian-case-016-exposed-concrete-color-tone-demo-iron-oxide-white-cement",
   "obsidian-case-003-euroform-exposed-concrete-airless-spray-500sqm",
-  "obsidian-case-046-jeju-hyeopjae-uhpc-panel-crack-repair"
+  "obsidian-case-046-jeju-hyeopjae-uhpc-panel-crack-repair",
+  "obsidian-case-062-jeju-nohyeong-concrete-spalling-rebar-corrosion-mortar-repair"
 ];

@@ -127,7 +127,7 @@ function toProject(plan, previous) {
     review_required: String(fm.review_required) === 'true',
 
     title: fm.title || '',
-    location: prev.location || fm.location || '',
+    location: ('location' in fm) ? (fm.location || '') : (prev.location || ''),
     building: prev.building || '',
     category: fm.category || '',
     date: prev.date || fm.date || '',
